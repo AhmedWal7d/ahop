@@ -165,10 +165,9 @@ footer li a:hover{color:#fff}
 #toTop svg{width:18px;height:18px}
 #toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:#fff;border-radius:999px;padding:12px 20px;font-size:13.5px;font-weight:500;box-shadow:0 18px 36px -18px rgba(0,0,0,.6);opacity:0;visibility:hidden;transition:.3s var(--ease);z-index:120;max-width:calc(100% - 32px);text-align:center}
 #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.skel{position:relative;overflow:hidden}
-.skel img{opacity:0;transition:opacity .5s}
-.skel.loaded img{opacity:1}
-.skel::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--cream-2) 30%,#FBF7EF 50%,var(--cream-2) 70%);background-size:200% 100%;animation:sh 1.4s linear infinite;transition:opacity .5s}
+.skel{position:relative;overflow:hidden;background:var(--cream-2)}
+.skel img{position:relative;z-index:1}
+.skel::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(100deg,var(--cream-2) 30%,#FBF7EF 50%,var(--cream-2) 70%);background-size:200% 100%;animation:sh 1.4s linear infinite;transition:opacity .5s}
 .skel.loaded::after{opacity:0;pointer-events:none}
 @keyframes sh{from{background-position:200% 0}to{background-position:-200% 0}}
 
